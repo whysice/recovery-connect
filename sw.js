@@ -1,4 +1,4 @@
-const CACHE = 'rc-shell-v2';
+const CACHE = 'rc-shell-v3';
 const SHELL = [
   '/',
   '/index.html',
@@ -7,7 +7,8 @@ const SHELL = [
   '/favicon-32.png',
   '/icon-192.png',
   '/icon-512.png',
-  '/apple-touch-icon.png',
+  '/assets/icons/apple-touch-icon.png',
+  '/assets/fonts/dm-sans-latin-var.woff2',
   '/whysice-motion.css',
   '/whysice-motion.js'
 ];
