@@ -706,7 +706,7 @@ main:focus{outline:none}
       </ul></div>
     </div>
     <div class="legal">
-      <div class="honest-tag">Built by <a href="https://whysice-hub.netlify.app/" target="_blank" rel="noopener">Whysice</a>. Verified February 2026. Not a government site. Free and confidential.</div>
+      <div class="honest-tag">Built by Whysice. Verified February 2026. Not a government site. Free and confidential.</div>
       <div class="legal-r">
         <button type="button" id="themeToggle2"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-moon"/></svg><span>Dark theme</span></button>
       </div>
@@ -853,7 +853,7 @@ function renderProviders(key){var cat=R[key];var county=surveyState.county?count
 var SCARCE={housing:'Shelter is genuinely scarce across Maine. These are the verified statewide options, not the full list. For live, county-by-county availability, call <a href="tel:211">211</a> anytime.',transport:'Rural transit is limited and varies a lot by county. Call <a href="tel:211">211</a> or your regional provider to check door-to-door eligibility.'};
 function scarceNote(key){return SCARCE[key]?'<div class="banner info-banner scarce-note" role="note">'+ic('info')+'<div class="ct">'+SCARCE[key]+'</div></div>':''}
 function emptyState(msg){return '<div class="empty-state" role="status"><div class="es-icon" aria-hidden="true">'+ic('search')+'</div><p class="es-msg">'+esc(msg)+'</p><p class="es-sub">Try another category, or call <a href="tel:211">211</a>. They can point you to what\'s available right now.</p><a class="back-home ctl" href="'+urlFor('home')+'" data-back="home">'+ic('arrow-left')+'Back to home</a></div>'}
-function footerHTML(){return '<div class="site-footer"><div class="sf-main">RecoveryConnect. Built with care in Maine.</div><div class="sf-dev">© 2025–2026 <a href="https://whysice-hub.netlify.app/" target="_blank" rel="noopener">Whysice</a> · An independent Whysice project, not a government site · Open Source <span class="license-badge">MIT</span></div></div>'}
+function footerHTML(){return '<div class="site-footer"><div class="sf-main">RecoveryConnect. Built with care in Maine.</div><div class="sf-dev">© 2025–2026 Whysice · An independent Whysice project, not a government site · Open Source <span class="license-badge">MIT</span></div></div>'}
 function renderCrisis(){var h=crumbs([{label:'Home',panel:'home'},{label:'Need help now'}]);h+=pageHead('Need help now');h+='<div class="banner crisis-banner" role="region" aria-label="Crisis information">'+ic('life-buoy')+'<div class="ct"><strong>In immediate danger? Call <a href="tel:911">911</a>.</strong><br>Everything below is free, confidential, and available 24/7.</div></div>';h+=sectionHTML('Hotlines that pick up',R.crisis.resources.length,R.crisis.resources.map(function(r){return '<li>'+card(r,'crisis')+'</li>'}).join(''));h+='<div class="banner info-banner" role="note">'+ic('triangle-alert')+'<div class="ct"><strong>Important</strong><br>RecoveryConnect is a resource directory only and is not a substitute for professional medical, legal, or crisis advice. If you are in immediate physical danger, call <strong><a href="tel:911">911</a></strong>. For a mental health or substance use crisis, call or text <strong><a href="tel:988">988</a></strong>.</div></div>';return h}
 var STAGE_IDS=STAGES.map(function(s){return s.id});
 function stageObj(id){return STAGES.find(function(x){return x.id===id})||STAGES[0]}

@@ -2,7 +2,7 @@
 
 ## 2026-12-10: Companion-site links paused
 
-1. Links to the Maine DOC Research Platform and "More from Whysice" are off the site until those sites are updated. They were in the footer, the © line, the About page and the bottom of the MDOC Data & Reports and County Jails & Facilities pages. The "Built by Whysice" and © credits are still there.
+1. Links to the Maine DOC Research Platform and "More from Whysice" are off the site until those sites are updated. They were in the footer, the © line, the About page and the bottom of the MDOC Data & Reports and County Jails & Facilities pages. The "Built by Whysice" and © credits are still there, as plain text with no link.
 2. The design mockup in mockups/ no longer links to the Maine DOC Research Platform either.
 
 ## 2026-12-10: Open Door redesign
