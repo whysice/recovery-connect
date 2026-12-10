@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-10: Companion-site links paused
+
+1. Links to the Maine DOC Research Platform and "More from Whysice" are off the site until those sites are updated. They were in the footer, the © line, the About page and the bottom of the MDOC Data & Reports and County Jails & Facilities pages. The "Built by Whysice" and © credits are still there.
+2. The design mockup in mockups/ no longer links to the Maine DOC Research Platform either.
+
 ## 2026-12-10: Open Door redesign
 
 1. The home page is now the Open Door layout. The map landing and the slide-in home panel are gone; you land straight on the help. A red strip at the very top always shows 988, SAMHSA (1-800-662-4357) and Never Use Alone (1-800-484-3731), and a red Call 988 button sits in the header on every page.
