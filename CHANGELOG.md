@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10: Share preview image
+
+1. Links to the site shared on Facebook, LinkedIn, X, Slack, iMessage and similar now show a preview image: the RecoveryConnect name, "Recovery and reentry resources across Maine. Free to use, always." and the Maine county map. The page already pointed to og-image.png, but the file was missing, so shares showed no image.
+
 ## 2026-12-10: Companion-site links paused
 
 1. Links to the Maine DOC Research Platform and "More from Whysice" are off the site until those sites are updated. They were in the footer, the © line, the About page and the bottom of the MDOC Data & Reports and County Jails & Facilities pages. The "Built by Whysice" and © credits are still there, as plain text with no link.
